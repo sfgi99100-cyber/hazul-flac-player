@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: hazul-flac-player
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: DEFAULT_STREAM_URL
+        value: http://live03.inlive.co.kr:14090/
+      - key: ALLOWED_HOST_SUFFIXES
+        value: inlive.co.kr
